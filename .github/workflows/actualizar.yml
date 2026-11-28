@@ -1,8 +1,10 @@
 name: Actualizar programa desde Notion
 
 on:
-  schedule:
-    - cron: "0 */3 * * *"   # cada 3 horas
+  # DESACTIVADO (28-11-2026, congreso terminado): ya no se ejecuta cada 3 horas.
+  # Para reactivarlo, quitar los # de las dos líneas siguientes.
+  # schedule:
+  #   - cron: "0 */3 * * *"   # cada 3 horas
   workflow_dispatch: {}       # botón "Run workflow" manual en GitHub
 
 permissions:
